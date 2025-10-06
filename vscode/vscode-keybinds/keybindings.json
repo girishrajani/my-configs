@@ -1,0 +1,28 @@
+// Place your key bindings in this file to override the defaults
+[
+  {
+    // To select content with ctrl+shift+down 
+    "key": "ctrl+shift+down",
+    "command": "cursorMove",
+    "args": {
+      "to": "down",
+      "by": "line",
+      "select": true
+    },
+    "when": "editorTextFocus"
+  },
+  {
+    // To select content with ctrl+shift+up
+    "key": "ctrl+shift+up",
+    "command": "cursorMove",
+    "args": {
+      "to": "up",
+      "by": "line",
+      "select": true
+    },
+    "when": "editorTextFocus"
+  }
+
+]
+
+// Add this in Keyboard Shourtcuts JSON

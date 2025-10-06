@@ -1,0 +1,18 @@
+{
+    "latex-workshop.codespaces.portforwarding.openDelay": 2000,
+    "latex-workshop.view.autoFocus.enabled": true,
+    "latex-workshop.view.pdf.hand": true,
+    "latex-workshop.view.pdf.sidebar.view": "thumbnails",
+    "latex-workshop.latexmk.args": [
+    "-pdf",
+    "-interaction=nonstopmode",  // Keeps going even if there's an error
+    "-file-line-error",
+    "-synctex=1",
+    "-pvc" // Preview continuously
+    ]
+    "latex-workshop.view.pdf.color.dark.backgroundColor": "#2D2D2D",
+    "latex-workshop.synctex": true,
+    "latex-workshop.view.pdf.viewer": "tab",
+}
+
+// add the above mentioned in User Settings JSON
